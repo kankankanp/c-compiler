@@ -1,6 +1,7 @@
 version: "3.7"
 services:
   app:
+    platform: linux/amd64
     build: .
     volumes: 
       - "./:/home/user/data"
